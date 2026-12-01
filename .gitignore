@@ -1,0 +1,8 @@
+# L'environnement du projet : chacun le reconstruit avec `uv sync`.
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# La clé du modèle ne quitte jamais votre poste.
+.env
