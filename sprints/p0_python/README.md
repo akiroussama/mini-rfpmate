@@ -21,17 +21,20 @@ Avant de commencer, une fois : `uv sync` (la séance ajoute FastAPI au projet).
 
 Avant le call, seuls : le test de 18 questions (30 min, « je ne sais pas » est une réponse acceptée). Il ne contient aucune ligne de Python.
 
-| Min | Bloc | Ce que vous faites |
-| --- | --- | --- |
-| 0-5 | Accroche | Vous voyez l'API finale tourner, et vous notez votre confiance en Python, de 1 à 5. |
-| 5-13 | Pourquoi Python | Vous écoutez, et vous dites où vous garderiez Java ou JS dans votre pile. |
-| 13-23 | Devine la sortie | Quatre pièges ci-dessous : vous prédisez, puis on exécute. |
-| 23-38 | Exercice 1 · `dates.py` | Une fonction, des tests rouges, vous les passez au vert. |
-| 38-51 | Exercice 2 · `modeles.py` | Une classe Pydantic. |
-| 51-69 | Exercice 3 · `api.py` | Votre route FastAPI, et sa page `/docs`. |
-| 69-74 | Exercice 4 · `outil.py` | Votre classe devient un outil. |
-| 74-79 | Bilan | Votre confiance de 1 à 5, à nouveau, et trois lignes dans le journal. |
-| 79-90 | Marge | Pour vos questions. Ce qui n'est pas fini se finit seul avant vendredi. |
+La séance alterne : une notion en slides, un exercice, puis on présente. Un cycle sur deux, le formateur code en direct et vous l'interrompez ; le suivant, c'est à vous, minuté, et l'un de vous présente son code à l'écran, même inachevé.
+
+| Min | Bloc | Qui code | Fichier |
+| --- | --- | --- | --- |
+| 0-12 | Pourquoi Python, pourquoi maintenant | personne : on écoute et on discute | |
+| 12-22 | Cycle 1 · types, None, f-strings | le formateur | `bases.py` : `resume()` |
+| 22-36 | Cycle 2 · listes, dictionnaires, boucles | vous, 8 min, puis une présentation | `bases.py` : `ouverts()`, `par_type()`, `budget_total()` |
+| 36-46 | Cycle 3 · fonctions et erreurs | le formateur, vous tapez avec lui | `dates.py` |
+| 46-60 | Cycle 4 · classes et Pydantic | vous, 9 min, puis une présentation | `modeles.py` |
+| 60-75 | Cycle 5 · FastAPI | le formateur écrit la route, vous la testez dans `/docs` | `api.py` |
+| 75-82 | Le pont, le bilan | votre confiance de 1 à 5, à nouveau, et trois lignes dans le journal | `outil.py` se finit seul |
+| 82-90 | Marge | vos questions | |
+
+Les quatre pièges de « Devine la sortie » arrivent pendant les cycles 1 à 3, chacun avec sa notion.
 
 ## Devine la sortie
 
@@ -63,13 +66,14 @@ print(reponse.get("usage", "absent"))
 print(reponse["usage"])
 ```
 
-## Les quatre exercices
+## Les exercices
 
 Chaque exercice a ses tests. Commencez seul, ouvrez `indices/` si vous bloquez, et gardez `corrige/` pour la fin. Chaque fichier du corrigé est complet : en dernier recours, il se recopie tel quel à la place du vôtre.
 
 | Exercice | Fichier à écrire | Tests |
 | --- | --- | --- |
-| 1 · Lire une date écrite de trois façons | `dates.py` | `uv run pytest sprints/p0_python/test_dates.py` |
+| 0 · Les bases (cycles 1 et 2) | `bases.py` | `uv run pytest sprints/p0_python/test_bases.py` |
+| 1 · Lire une date écrite de deux façons | `dates.py` | `uv run pytest sprints/p0_python/test_dates.py` |
 | 2 · L'échéance en Pydantic | `modeles.py` | `uv run pytest sprints/p0_python/test_modeles.py` |
 | 3 · Votre API | `api.py` | `uv run pytest sprints/p0_python/test_api.py` |
 | 4 · La classe devient un outil | `outil.py` | `uv run pytest sprints/p0_python/test_outil.py` |
