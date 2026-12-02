@@ -19,6 +19,9 @@ dev = [
 package = false
 
 [tool.pytest.ini_options]
-testpaths = ["sprints"]
+# `uv run pytest`, sans rien d'autre, lance les sprints et les missions. Un défi se lance par son chemin.
+testpaths = ["sprints", "missions"]
+# Les tests des missions importent le code de l'application : `from mini_rfpmate import ...`.
+pythonpath = ["."]
 # Les corrigés ne sont jamais lancés avec vos tests.
 norecursedirs = [".*", "corrige", "build", "dist", "venv"]
