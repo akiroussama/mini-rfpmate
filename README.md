@@ -60,9 +60,9 @@ Si une de ces commandes bloque, n'insistez pas plus de dix minutes. Écrivez à 
 
 | Jour | Ce que vous faites | Durée |
 | --- | --- | --- |
-| Mercredi 2 décembre | La séance d'ouverture : le parcours, ce que vous construisez, la méthode | 1 h de call |
-| Jeudi 3 décembre | Un 1 to 1 pour régler votre poste et vos horaires. Puis, seul : le test de départ, reçu et rendu par message, et les sprints D1 et D2 | 15 min de call, puis 30 min et 2 fois 40 min |
-| Vendredi 4 décembre | Avant le call : les sprints D3 et D4, si vous ne les avez pas finis jeudi. Pendant le call, vous montrez votre premier appel à un modèle. Ensuite, vous envoyez votre premier bilan écrit | 2 fois 40 min, 45 min de call, puis 20 min seul |
+| Mercredi 2 décembre | La séance d'ouverture : le parcours, ce que vous construisez, la méthode. Le soir, seul : les étapes 1 et 2 de « Démarrer en trois commandes » (installer `uv`, cloner, `uv sync`, `uv --version`), et rien d'autre. Envoyez à Oussama une capture de la fin de `uv sync`, ou l'erreur exacte | 1 h de call, puis 20 à 30 min seul |
+| Jeudi 3 décembre | D'abord, seul et avant tout sprint : le test de départ, reçu et rendu par message. Puis, pendant le call : les sprints D1 et D2, en direct | 30 min seul, puis le call |
+| Vendredi 4 décembre | Pendant le call : les sprints D3 et D4, en direct, et chacun fait répondre un modèle. Vous rapportez ce que vous avez observé entre le faux modèle et le vrai. Ensuite, vous envoyez votre premier bilan écrit | le call, puis 20 min seul |
 
 | Sprint | La notion | Sa commande |
 | --- | --- | --- |
@@ -71,7 +71,7 @@ Si une de ces commandes bloque, n'insistez pas plus de dix minutes. Écrivez à 
 | [D3 · Valider un objet avec Pydantic](sprints/d3_pydantic/README.md) | Une donnée se vérifie à l'entrée | `uv run pytest sprints/d3_pydantic` |
 | [D4 · Appeler un modèle par HTTP](sprints/d4_appel/README.md) | Un modèle est une API HTTP | `uv run pytest sprints/d4_appel` |
 
-Chaque sprint a sa page : le `README.md` de son dossier. Suivez-y les six étapes, dans l'ordre. Les quatre sprints sont à finir avant le call de vendredi. Le démarrage est fini quand cette commande affiche `34 passed` :
+Chaque sprint a sa page : le `README.md` de son dossier. Suivez-y les six étapes, dans l'ordre. D1 et D2 se font pendant le call de jeudi, D3 et D4 pendant celui de vendredi ; finissez seul ce qui reste. Le démarrage est fini quand cette commande affiche `34 passed` :
 
 ```
 uv run pytest sprints/d1_poste sprints/d2_test sprints/d3_pydantic sprints/d4_appel
@@ -121,7 +121,7 @@ Si vous travaillez depuis une archive ZIP, dites-le à Oussama avant lundi : la 
 | Mardi 8 décembre | 1 to 1, 15 min, avec l'un de vous | Les sprints S1.3 et S1.4 | 1 h 20 |
 | Mercredi 9 décembre | Cours, 45 min | Le sprint S1.5, puis le début de la mission | 1 h 40 |
 | Jeudi 10 décembre | 1 to 1, 15 min, avec l'autre | La fin de la mission, votre défi, votre PR, la relecture de la PR de l'autre | 3 h 20 |
-| Vendredi 11 décembre | Présentation, 45 min : chacun montre sa mission et enseigne son défi à l'autre | Après le call : votre bilan écrit, envoyé à Oussama | 20 min |
+| Vendredi 11 décembre | Présentation, 45 min : chacun montre sa mission et enseigne son défi à l'autre. Puis le point de contrôle de la démo : votre objet validé sur l'avis ONFE avec le faux modèle, puis le même appel chez votre fournisseur | Après le call : votre bilan écrit, envoyé à Oussama | 20 min |
 
 La répartition par jour est indicative. Une seule échéance compte : la PR ouverte le jeudi soir. Cette semaine, le 1 to 1 vous rend le résultat de votre test de départ. La première validation d'une maîtrise a lieu en semaine 2.
 
@@ -199,7 +199,7 @@ git commit -m "D1 : le poste est prêt"
 git push -u origin votre-prenom
 ```
 
-Avant le call de vendredi 4 décembre, votre branche est poussée avec ses quatre sprints. À partir de la semaine 1, chaque semaine a sa branche et sa PR : la section de la semaine donne les commandes.
+À la fin du vendredi 4 décembre, votre branche est poussée avec ses quatre sprints. À partir de la semaine 1, chaque semaine a sa branche et sa PR : la section de la semaine donne les commandes.
 
 ## La clé du modèle
 
