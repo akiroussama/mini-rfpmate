@@ -2,7 +2,7 @@
 
     uv run python sprints/p0_python/devine.py 3
 
-Sans numéro, les quatre extraits s'exécutent l'un après l'autre.
+Sans numéro, tous les extraits s'exécutent l'un après l'autre.
 """
 
 import sys
@@ -36,7 +36,29 @@ def extrait_4():
     print(reponse["usage"])
 
 
-EXTRAITS = [extrait_1, extrait_2, extrait_3, extrait_4]
+def extrait_5():
+    print(7 / 2, 7 // 2, -7 // 2)
+
+
+def extrait_6():
+    a = ["AOI-03", "AON-12"]
+    b = a
+    b.append("AOI-04")
+    print(a)
+    print(a is b, a == ["AOI-03", "AON-12", "AOI-04"])
+
+
+def extrait_7():
+    fonctions = [lambda: i for i in range(3)]
+    print([f() for f in fonctions])
+
+
+def extrait_8():
+    print(0.1 + 0.2 == 0.3)
+    print(round(2.5), round(3.5))
+
+
+EXTRAITS = [extrait_1, extrait_2, extrait_3, extrait_4, extrait_5, extrait_6, extrait_7, extrait_8]
 
 if __name__ == "__main__":
     choix = [int(a) for a in sys.argv[1:]] or range(1, len(EXTRAITS) + 1)
