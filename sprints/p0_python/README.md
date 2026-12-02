@@ -34,11 +34,11 @@ La séance alterne : une notion en slides, un exercice, puis on présente. Un cy
 | 75-82 | Le pont, le bilan | votre confiance de 1 à 5, à nouveau, et trois lignes dans le journal | `outil.py` se finit seul |
 | 82-90 | Marge | vos questions | |
 
-Les quatre pièges de « Devine la sortie » arrivent pendant les cycles 1 à 3, chacun avec sa notion.
+Les huit pièges de « Devine la sortie » arrivent pendant les cycles, chacun avec sa notion. Après chaque cycle, un défi plus dur vous attend, minuté, sans IA : voir [`defis/`](defis/README.md).
 
 ## Devine la sortie
 
-Pour chaque extrait, écrivez votre réponse **avant** de lancer `uv run python sprints/p0_python/devine.py N`. Un point par bonne réponse. Les quatre pièges surprennent souvent un développeur Java ou JavaScript, et chacun compte quand on traite la réponse d'un modèle.
+Pour chaque extrait, écrivez votre réponse **avant** de lancer `uv run python sprints/p0_python/devine.py N`. Un point par bonne réponse. Ces pièges surprennent souvent un développeur Java ou JavaScript, et chacun compte quand on traite la réponse d'un modèle.
 
 ```python
 # 1 · une annotation de type
@@ -64,6 +64,24 @@ print("renseignée" if garantie is not None else "absente")
 reponse = {"choices": [], "model": "faux-modele-1"}
 print(reponse.get("usage", "absent"))
 print(reponse["usage"])
+
+# 5 · diviser
+print(7 / 2, 7 // 2, -7 // 2)
+
+# 6 · une deuxième variable
+a = ["AOI-03", "AON-12"]
+b = a
+b.append("AOI-04")
+print(a)
+print(a is b, a == ["AOI-03", "AON-12", "AOI-04"])
+
+# 7 · trois fonctions
+fonctions = [lambda: i for i in range(3)]
+print([f() for f in fonctions])
+
+# 8 · des nombres à virgule
+print(0.1 + 0.2 == 0.3)
+print(round(2.5), round(3.5))
 ```
 
 ## Les exercices
@@ -77,6 +95,7 @@ Chaque exercice a ses tests. Commencez seul, ouvrez `indices/` si vous bloquez, 
 | 2 · L'échéance en Pydantic | `modeles.py` | `uv run pytest sprints/p0_python/test_modeles.py` |
 | 3 · Votre API | `api.py` | `uv run pytest sprints/p0_python/test_api.py` |
 | 4 · La classe devient un outil | `outil.py` | `uv run pytest sprints/p0_python/test_outil.py` |
+| Défis 1 à 5, un par cycle | `defis/d1_montant.py` … `defis/d5_api.py` | voir [`defis/README.md`](defis/README.md) |
 
 Pour voir votre API dans le navigateur :
 
