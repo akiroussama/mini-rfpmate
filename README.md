@@ -61,7 +61,7 @@ Si une de ces commandes bloque, n'insistez pas plus de dix minutes. Écrivez à 
 | Jour | Ce que vous faites | Durée |
 | --- | --- | --- |
 | Mercredi 2 décembre | La séance d'ouverture : le parcours, ce que vous construisez, la méthode. Le soir, seul : les étapes 1 et 2 de « Démarrer en trois commandes » (installer `uv`, cloner, `uv sync`, `uv --version`), et rien d'autre. Envoyez à Oussama une capture de la fin de `uv sync`, ou l'erreur exacte | 1 h de call, puis 20 à 30 min seul |
-| Jeudi 3 décembre | D'abord, seul et avant tout sprint : le test de départ, reçu et rendu par message. Puis, pendant le call : les sprints D1 et D2, en direct | 30 min seul, puis le call |
+| Jeudi 3 décembre | D'abord, seul et avant tout sprint : le test de départ, reçu et rendu par message. Puis, pendant le call : la séance [P0 · Python pour l'agentique](sprints/p0_python/README.md), en direct. Le soir ou vendredi matin, seuls : D1 et D2 | 30 min seul, 1 h 30 de call, puis D1 et D2 seuls |
 | Vendredi 4 décembre | Pendant le call : les sprints D3 et D4, en direct, et chacun fait répondre un modèle. Vous rapportez ce que vous avez observé entre le faux modèle et le vrai. Ensuite, vous envoyez votre premier bilan écrit | le call, puis 20 min seul |
 
 | Sprint | La notion | Sa commande |
@@ -71,7 +71,7 @@ Si une de ces commandes bloque, n'insistez pas plus de dix minutes. Écrivez à 
 | [D3 · Valider un objet avec Pydantic](sprints/d3_pydantic/README.md) | Une donnée se vérifie à l'entrée | `uv run pytest sprints/d3_pydantic` |
 | [D4 · Appeler un modèle par HTTP](sprints/d4_appel/README.md) | Un modèle est une API HTTP | `uv run pytest sprints/d4_appel` |
 
-Chaque sprint a sa page : le `README.md` de son dossier. Suivez-y les six étapes, dans l'ordre. D1 et D2 se font pendant le call de jeudi, D3 et D4 pendant celui de vendredi ; finissez seul ce qui reste. Le démarrage est fini quand cette commande affiche `34 passed` :
+Chaque sprint a sa page : le `README.md` de son dossier. Suivez-y les six étapes, dans l'ordre. Jeudi, le call est la séance Python P0 ; D1 et D2 se font seuls ensuite, D3 et D4 pendant le call de vendredi. Finissez seul ce qui reste. Le démarrage est fini quand cette commande affiche `34 passed` :
 
 ```
 uv run pytest sprints/d1_poste sprints/d2_test sprints/d3_pydantic sprints/d4_appel
@@ -107,7 +107,7 @@ Vérifiez l'arrivée du kit :
 uv run pytest
 ```
 
-La commande compte 162 tests : les 34 du démarrage, verts si vous les avez finis, et les 128 de la semaine, rouges. C'est normal.
+La commande compte 188 tests : les 34 du démarrage et les 26 de la séance Python, verts si vous les avez finis, et les 128 de la semaine, rouges. C'est normal.
 
 Si la fusion signale un conflit, n'insistez pas : écrivez à Oussama, avec le message complet.
 
