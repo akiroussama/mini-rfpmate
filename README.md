@@ -55,9 +55,9 @@ Si une de ces commandes bloque, n'insistez pas plus de dix minutes. Écrivez à 
 
 | Jour | Ce que vous faites | Durée |
 | --- | --- | --- |
-| Mercredi 2 décembre | La séance d'ouverture : le parcours, ce que vous construisez, la méthode | 1 h de call |
-| Jeudi 3 décembre | Un 1 to 1 pour régler votre poste et vos horaires. Puis, seul : le test de départ, reçu et rendu par message, et les sprints D1 et D2 | 15 min de call, puis 30 min et 2 fois 40 min |
-| Vendredi 4 décembre | Avant le call : les sprints D3 et D4, si vous ne les avez pas finis jeudi. Pendant le call, vous montrez votre premier appel à un modèle. Ensuite, vous envoyez votre premier bilan écrit | 2 fois 40 min, 45 min de call, puis 20 min seul |
+| Mercredi 2 décembre | La séance d'ouverture : le parcours, ce que vous construisez, la méthode. Le soir, seul : les étapes 1 et 2 de « Démarrer en trois commandes » (installer `uv`, cloner, `uv sync`, `uv --version`), et rien d'autre. Envoyez à Oussama une capture de la fin de `uv sync`, ou l'erreur exacte | 1 h de call, puis 20 à 30 min seul |
+| Jeudi 3 décembre | D'abord, seul et avant tout sprint : le test de départ, reçu et rendu par message. Puis, pendant le call : les sprints D1 et D2, en direct | 30 min seul, puis le call |
+| Vendredi 4 décembre | Pendant le call : les sprints D3 et D4, en direct, et chacun fait répondre un modèle. Vous rapportez ce que vous avez observé entre le faux modèle et le vrai. Ensuite, vous envoyez votre premier bilan écrit | le call, puis 20 min seul |
 
 | Sprint | La notion | Sa commande |
 | --- | --- | --- |
@@ -66,7 +66,7 @@ Si une de ces commandes bloque, n'insistez pas plus de dix minutes. Écrivez à 
 | [D3 · Valider un objet avec Pydantic](sprints/d3_pydantic/README.md) | Une donnée se vérifie à l'entrée | `uv run pytest sprints/d3_pydantic` |
 | [D4 · Appeler un modèle par HTTP](sprints/d4_appel/README.md) | Un modèle est une API HTTP | `uv run pytest sprints/d4_appel` |
 
-Chaque sprint a sa page : le `README.md` de son dossier. Suivez-y les six étapes, dans l'ordre. Les quatre sprints sont à finir avant le call de vendredi : le démarrage est fini quand `uv run pytest` affiche 34 tests verts.
+Chaque sprint a sa page : le `README.md` de son dossier. Suivez-y les six étapes, dans l'ordre. D1 et D2 se font pendant le call de jeudi, D3 et D4 pendant celui de vendredi ; finissez seul ce qui reste : le démarrage est fini quand `uv run pytest` affiche 34 tests verts.
 
 ## Les règles du jeu
 
@@ -91,7 +91,7 @@ git commit -m "D1 : le poste est prêt"
 git push -u origin votre-prenom
 ```
 
-Avant le call de vendredi, votre branche est poussée avec ses quatre sprints. Les PR relues par l'autre commencent en semaine 1.
+À la fin du vendredi 4 décembre, votre branche est poussée avec ses quatre sprints. Les PR relues par l'autre commencent en semaine 1.
 
 ## La clé du modèle
 
