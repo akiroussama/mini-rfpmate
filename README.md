@@ -107,7 +107,7 @@ Vérifiez l'arrivée du kit :
 uv run pytest
 ```
 
-La commande compte 188 tests : les 34 du démarrage et les 26 de la séance Python, verts si vous les avez finis, et les 128 de la semaine, rouges. C'est normal.
+La commande compte 197 tests : les 34 du démarrage et les 35 de la séance Python, verts si vous les avez finis, et les 128 de la semaine, rouges. C'est normal.
 
 Si la fusion signale un conflit, n'insistez pas : écrivez à Oussama, avec le message complet.
 
