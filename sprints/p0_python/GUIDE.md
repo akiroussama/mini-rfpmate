@@ -127,7 +127,7 @@ Bon à savoir : `date(2027, 2, 31)` lève déjà `ValueError` tout seul. Rien à
 uv run pytest sprints/p0_python/test_dates.py
 ```
 
-**C'est fini quand** tous les tests de `test_dates.py` passent.
+**C'est fini quand** vous voyez `10 passed`.
 
 **Si tu bloques :** `indices/1-dates.md`, puis `corrige/dates.py`.
 
@@ -156,7 +156,7 @@ Pourquoi c'est important : un modèle d'IA rend du texte. Les annotations de typ
 uv run pytest sprints/p0_python/test_modeles.py
 ```
 
-**C'est fini quand** tous les tests passent. Puis provoquez une erreur exprès, avec une heure à 24, et lisez le message : demain, on le lira ensemble.
+**C'est fini quand** vous voyez `8 passed`. Puis provoquez une erreur exprès, avec une heure à 24, et lisez le message : demain, on le lira ensemble.
 
 ```
 uv run python -c "from sprints.p0_python.modeles import Echeance; Echeance(reference='A', date_limite='2027-03-15', heure=24)"
@@ -197,7 +197,7 @@ Ouvrez http://127.0.0.1:8000/docs, cliquez sur `POST /echeance`, puis « Try it 
 
 Essayez aussi un corps vide `{}`, puis un texte sans date. Vous obtenez deux refus 422. Notez pourquoi ils sont différents : on en parle demain.
 
-**C'est fini quand** les tests passent et que `/docs` vous rend `2027-03-01`.
+**C'est fini quand** vous voyez `6 passed` et que `/docs` vous rend `2027-03-01`.
 
 **Si tu bloques :** `indices/3-api.md`, puis `corrige/api.py`.
 
@@ -214,7 +214,7 @@ Essayez aussi un corps vide `{}`, puis un texte sans date. Vous obtenez deux ref
 uv run pytest sprints/p0_python/test_outil.py
 ```
 
-**C'est fini quand** les tests passent. Lancez ensuite tout le dossier :
+**C'est fini quand** vous voyez `2 passed`. Lancez ensuite tout le dossier :
 ```
 uv run pytest sprints/p0_python
 ```
@@ -240,3 +240,23 @@ Pour réviser une notion, la page https://academy.shirokko.net/python reprend le
 3. l'exercice que je présente demain, et l'endroit où j'ai bloqué.
 
 Puis notez votre aisance en Python, de 1 à 5. On la compare à celle de ce matin.
+
+## Rendre votre travail (2 min)
+
+Poussez votre code sur une branche à votre prénom, même s'il n'est pas fini. Remplacez `prenom` par le vôtre, en minuscules :
+
+```
+git checkout -b prenom
+git add sprints
+git commit -m "P0 : mes exercices"
+git push -u origin prenom
+```
+
+**C'est fini quand** votre branche apparaît sur GitHub, dans la liste des branches du dépôt.
+
+## Ce que vous apportez demain
+
+1. Des tests verts : au minimum `bases.py` (`9 passed`), l'objectif est `35 passed`.
+2. Votre code poussé sur votre branche.
+3. Votre score à « Devinez la sortie », sur 8.
+4. Vos trois lignes de journal et votre aisance de 1 à 5.
