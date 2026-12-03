@@ -1,5 +1,7 @@
 # P0 · Python pour l'agentique, en 1 h 30
 
+**Pour travailler seul, pas à pas : [`GUIDE.md`](GUIDE.md).**
+
 **Séance en direct, jeudi 3 décembre · 90 min · une commande :** `uv run pytest sprints/p0_python`
 
 Vous savez déjà programmer. Cette séance ne vous apprend pas à coder : elle traduit ce que vous savez en Python, et montre les quatre outils qui reviendront chaque semaine : `uv`, `pytest`, Pydantic et FastAPI. Après la séance, D1 et D2 se font seuls, avant vendredi.
