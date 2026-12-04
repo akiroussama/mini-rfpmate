@@ -4,5 +4,9 @@ __pycache__/
 *.pyc
 .pytest_cache/
 
-# La clé du modèle ne quitte jamais votre poste.
+# La clé du modèle ne quitte jamais votre poste : aucun fichier fini par « .env » n'entre dans Git.
 .env
+*.env
+
+# La feuille de répétition du défi S1 métier se refait à chaque lancement.
+defis/s1_metier_dix_fois/feuille-fictif.md

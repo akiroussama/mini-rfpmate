@@ -144,10 +144,10 @@ Ajoutez les deux réponses du vrai modèle, mot pour mot : vous les montrerez ve
 
 ```
 uv run pytest sprints/d4_appel
-uv run pytest
+uv run pytest sprints/d1_poste sprints/d2_test sprints/d3_pydantic sprints/d4_appel
 ```
 
-La première commande affiche `6 passed`. La seconde lance les quatre sprints : `34 passed`. Le démarrage est fini.
+La première commande affiche `6 passed`. La seconde lance les quatre sprints du démarrage : `34 passed`. Le démarrage est fini.
 
 ## Points clés
 
