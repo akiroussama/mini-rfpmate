@@ -6,6 +6,7 @@ Le dépôt de la cohorte pilote. Vous y reconstruisez RFP Mate en petit, une ma�
 | --- | --- |
 | Vous arrivez, ou vous finissez les quatre sprints du démarrage | [Récupérer le dépôt](#récupérer-le-dépôt), puis [Le démarrage](#le-démarrage--2-au-4-décembre) |
 | Vous commencez la semaine 1 | [La semaine 1](#la-semaine-1--parler-à-un-modèle--7-au-11-décembre) |
+| Vous suivez le parcours accéléré, une quête par jour | La page des quêtes : https://academy.shirokko.net/quetes. Elle dit, étape par étape, quoi faire dans ce dépôt. |
 
 ## Récupérer le dépôt
 
